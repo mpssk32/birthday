@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0c0713" />
+    <meta
+      name="description"
+      content="Тёплый сайт-поздравление для Оли: коллекция текстовых и видеопосланий от самых близких."
+    />
+    <title>С днём рождения, Оля — тёплые слова и видеопоздравления</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/fonts/cormorant-garamond-italic-cyrillic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/cormorant-garamond-normal-cyrillic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/manrope-normal-cyrillic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <link rel="stylesheet" href="/fonts.css" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <svg class="svg-defs" aria-hidden="true">
+      <symbol id="icon-heart" viewBox="0 0 24 24">
+        <path
+          d="M12 21s-7.55-4.46-10-8.6C.5 9.4 2.2 5.15 6.1 4.3c2.2-.48 4.1.58 5.9 2.6 1.8-2.02 3.7-3.08 5.9-2.6 3.9.85 5.6 5.1 4.1 8.1C19.55 16.54 12 21 12 21Z"
+        />
+      </symbol>
+      <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+        <path d="M5 12h14M13 6l6 6-6 6" />
+      </symbol>
+      <symbol id="icon-arrow-down" viewBox="0 0 24 24">
+        <path d="M12 4v16M6 14l6 6 6-6" />
+      </symbol>
+      <symbol id="icon-chevron-left" viewBox="0 0 24 24">
+        <path d="M15 5l-7 7 7 7" />
+      </symbol>
+      <symbol id="icon-chevron-right" viewBox="0 0 24 24">
+        <path d="M9 5l7 7-7 7" />
+      </symbol>
+      <symbol id="icon-close" viewBox="0 0 24 24">
+        <path d="M6 6l12 12M18 6L6 18" />
+      </symbol>
+      <symbol id="icon-play" viewBox="0 0 24 24">
+        <path d="M8 5.7c0-1.1 1.2-1.8 2.1-1.2l9.1 5.8c.9.6.9 1.8 0 2.4l-9.1 5.8c-.9.6-2.1-.1-2.1-1.2V5.7Z" />
+      </symbol>
+      <symbol id="icon-video" viewBox="0 0 24 24">
+        <rect x="3" y="6" width="12" height="12" rx="3" />
+        <path d="M15 10.2l4.4-2.5c.7-.4 1.6.1 1.6.9v6.8c0 .8-.9 1.3-1.6.9L15 13.8" />
+      </symbol>
+      <symbol id="icon-pen" viewBox="0 0 24 24">
+        <path d="M4 20h4l11.2-11.2a2.8 2.8 0 0 0-4-4L4 16v4Z" />
+        <path d="M13.5 6.5l4 4" />
+      </symbol>
+      <symbol id="icon-upload" viewBox="0 0 24 24">
+        <path d="M12 16V4M7 9l5-5 5 5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3" />
+      </symbol>
+      <symbol id="icon-trash" viewBox="0 0 24 24">
+        <path d="M4 7h16M9 7V4h6v3M6.5 7l.8 13h9.4l.8-13M10 11v5M14 11v5" />
+      </symbol>
+      <symbol id="icon-sparkle" viewBox="0 0 24 24">
+        <path d="M12 2.5c.55 5.42 4.08 8.95 9.5 9.5-5.42.55-8.95 4.08-9.5 9.5-.55-5.42-4.08-8.95-9.5-9.5 5.42-.55 8.95-4.08 9.5-9.5Z" />
+      </symbol>
+      <symbol id="icon-lock" viewBox="0 0 24 24">
+        <rect x="5" y="10" width="14" height="10" rx="3" />
+        <path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v2" />
+      </symbol>
+      <symbol id="icon-logout" viewBox="0 0 24 24">
+        <path d="M10 5H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h4M14 8l4 4-4 4M8 12h10" />
+      </symbol>
+    </svg>
+
+    <div class="page-background" aria-hidden="true">
+      <span class="glow glow--rose"></span>
+      <span class="glow glow--violet"></span>
+      <span class="glow glow--wine"></span>
+      <span class="noise"></span>
+    </div>
+
+    <header class="site-header shell">
+      <a class="brand" href="#top" aria-label="В начало">
+        <span class="brand__mark">
+          <svg class="icon"><use href="#icon-heart"></use></svg>
+        </span>
+        <span class="brand__word">для Оли</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="#greetings">Поздравления</a>
+        <a href="#add">Оставить слова</a>
+      </nav>
+
+      <button class="button button--header" type="button" data-open-modal>
+        <svg class="icon"><use href="#icon-pen"></use></svg>
+        <span>Поздравить</span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero shell">
+        <div class="hero__copy">
+          <p class="eyebrow reveal">
+            <svg class="icon"><use href="#icon-sparkle"></use></svg>
+            С днём рождения, любимая Оля
+          </p>
+
+          <h1 class="hero__title reveal">
+            Ты — наше
+            <em>сердце</em>
+          </h1>
+
+          <p class="hero__lead reveal">
+            Собрали в одном месте самые тёплые слова, объятия и видеопослания.
+            Всё, что так хочется сказать тебе лично.
+          </p>
+
+          <div class="hero__actions reveal">
+            <a class="button button--primary" href="#greetings">
+              Смотреть поздравления
+              <svg class="icon"><use href="#icon-arrow-down"></use></svg>
+            </a>
+            <button class="button button--ghost" type="button" data-open-modal>
+              Оставить своё
+              <svg class="icon"><use href="#icon-heart"></use></svg>
+            </button>
+          </div>
+
+          <div class="hero__note reveal">
+            <div class="avatar-stack" data-hero-avatars aria-hidden="true">
+              <span class="avatar avatar--four">
+                <svg class="icon"><use href="#icon-heart"></use></svg>
+              </span>
+            </div>
+            <p data-hero-note>
+              Пока здесь тихо —<br />
+              оставь первое поздравление
+            </p>
+          </div>
+        </div>
+
+        <div class="hero-art reveal" aria-hidden="true">
+          <div class="hero-art__aura"></div>
+          <svg class="orbit orbit--outer" viewBox="0 0 500 500">
+            <defs>
+              <path
+                id="orbitPath"
+                d="M250,250 m-205,0 a205,205 0 1,1 410,0 a205,205 0 1,1 -410,0"
+              />
+            </defs>
+            <text>
+              <textPath href="#orbitPath" startOffset="0%">
+                С ЛЮБОВЬЮ · ДЛЯ САМОЙ ЛУЧШЕЙ · С ЛЮБОВЬЮ · ДЛЯ САМОЙ ЛУЧШЕЙ ·
+              </textPath>
+            </text>
+          </svg>
+          <svg class="orbit orbit--inner" viewBox="0 0 500 500">
+            <circle cx="250" cy="250" r="158" />
+          </svg>
+
+          <div class="seal">
+            <span class="seal__shine"></span>
+            <div class="seal__disc">
+              <span class="seal__top">с любовью</span>
+              <span class="seal__letter">О</span>
+              <span class="seal__bottom">навсегда</span>
+            </div>
+          </div>
+
+          <span class="hero-art__spark hero-art__spark--one">✦</span>
+          <span class="hero-art__spark hero-art__spark--two">✦</span>
+          <span class="hero-art__spark hero-art__spark--three">✦</span>
+
+          <div class="floating-note floating-note--one">
+            <span class="floating-note__dot"></span>
+            самая любимая
+          </div>
+          <div class="floating-note floating-note--two">
+            <svg class="icon"><use href="#icon-heart"></use></svg>
+            ты — наш дом
+          </div>
+        </div>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>
+            любовь <i>✦</i> нежность <i>✦</i> забота <i>✦</i> теплота
+            <i>✦</i> дом <i>✦</i> радость <i>✦</i> любовь <i>✦</i>
+            нежность <i>✦</i> забота <i>✦</i> теплота <i>✦</i> дом
+            <i>✦</i> радость <i>✦</i>
+          </span>
+          <span>
+            любовь <i>✦</i> нежность <i>✦</i> забота <i>✦</i> теплота
+            <i>✦</i> дом <i>✦</i> радость <i>✦</i> любовь <i>✦</i>
+            нежность <i>✦</i> забота <i>✦</i> теплота <i>✦</i> дом
+            <i>✦</i> радость <i>✦</i>
+          </span>
+        </div>
+      </div>
+
+      <section class="greetings section shell" id="greetings">
+        <header class="section-head reveal">
+          <div>
+            <p class="section-kicker">
+              <span></span>
+              галерея тёплых слов
+            </p>
+            <h2>Поздравления, <em>в которых — мы</em></h2>
+            <p class="section-lead">
+              Листай — здесь собраны голоса самых близких.
+            </p>
+          </div>
+          <div class="section-meta" aria-label="Статистика поздравлений">
+            <span><strong data-total>0</strong> посланий</span>
+            <span class="section-meta__divider"></span>
+            <span><strong data-video-count>0</strong> видео</span>
+          </div>
+        </header>
+
+        <div
+          class="carousel reveal"
+          data-carousel
+          role="region"
+          aria-roledescription="карусель"
+          aria-label="Поздравления для Оли"
+        >
+          <button
+            class="carousel-arrow carousel-arrow--prev"
+            type="button"
+            data-prev
+            aria-label="Предыдущее поздравление"
+          >
+            <svg class="icon"><use href="#icon-chevron-left"></use></svg>
+          </button>
+
+          <div class="carousel-stage" data-stage>
+            <div class="carousel-track" data-track></div>
+            <div class="carousel-loader" data-loader>
+              <span></span>
+              <p>Собираем тёплые слова…</p>
+            </div>
+            <div class="carousel-empty" data-empty hidden>
+              <svg class="icon"><use href="#icon-heart"></use></svg>
+              <p>Здесь пока тихо. Стань первым, кто поздравит Олю.</p>
+              <button class="button button--primary" type="button" data-empty-action>
+                Добавить поздравление
+              </button>
+            </div>
+          </div>
+
+          <button
+            class="carousel-arrow carousel-arrow--next"
+            type="button"
+            data-next
+            aria-label="Следующее поздравление"
+          >
+            <svg class="icon"><use href="#icon-chevron-right"></use></svg>
+          </button>
+        </div>
+
+        <div class="carousel-controls reveal">
+          <div class="carousel-dots" data-dots aria-label="Выбрать поздравление"></div>
+          <div class="carousel-counter" aria-hidden="true">
+            <span data-current>01</span>
+            <i></i>
+            <span data-total-slides>00</span>
+          </div>
+        </div>
+        <p class="carousel-hint reveal">листайте стрелками или свайпом</p>
+      </section>
+
+      <section class="invite section shell" id="add">
+        <div class="invite__panel reveal">
+          <span class="invite__orb invite__orb--one" aria-hidden="true"></span>
+          <span class="invite__orb invite__orb--two" aria-hidden="true"></span>
+          <span class="invite__flower invite__flower--left" aria-hidden="true">✿</span>
+          <span class="invite__flower invite__flower--right" aria-hidden="true">✿</span>
+
+          <p class="section-kicker section-kicker--center">
+            <span></span>
+            место для твоих слов
+            <span></span>
+          </p>
+          <h2>У тебя тоже есть,<br /><em>что сказать Оле?</em></h2>
+          <p class="invite__lead">
+            Напиши несколько тёплых строк или запиши видео. Твоё поздравление
+            сразу появится в общей карусели.
+          </p>
+          <button class="button button--light" type="button" data-open-modal>
+            <svg class="icon"><use href="#icon-pen"></use></svg>
+            Добавить поздравление
+          </button>
+          <p class="invite__hint">
+            <svg class="icon"><use href="#icon-video"></use></svg>
+            текст или видео · займёт минуту
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer shell">
+      <span class="brand__mark">
+        <svg class="icon"><use href="#icon-heart"></use></svg>
+      </span>
+      <p>Сделано с любовью для самой лучшей Оли</p>
+      <button class="admin-trigger" type="button" data-open-admin>
+        <svg class="icon"><use href="#icon-lock"></use></svg>
+        Управление
+      </button>
+      <span>© <span data-year></span></span>
+    </footer>
+
+    <div class="modal" data-modal aria-hidden="true">
+      <div class="modal__backdrop" data-close-modal></div>
+      <div
+        class="modal__dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+      >
+        <button
+          class="modal__close"
+          type="button"
+          data-close-modal
+          aria-label="Закрыть"
+        >
+          <svg class="icon"><use href="#icon-close"></use></svg>
+        </button>
+
+        <div class="modal__intro">
+          <p class="section-kicker">
+            <span></span>
+            тёплые слова
+          </p>
+          <h2 id="modal-title">Поздравление <em>для Оли</em></h2>
+          <p>Выбери формат — и скажи то, что давно хотел.</p>
+        </div>
+
+        <div class="modal__tabs" role="tablist" aria-label="Формат поздравления">
+          <button
+            class="modal__tab is-active"
+            type="button"
+            role="tab"
+            aria-selected="true"
+            data-tab="text"
+          >
+            <svg class="icon"><use href="#icon-pen"></use></svg>
+            Текст
+          </button>
+          <button
+            class="modal__tab"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            data-tab="video"
+          >
+            <svg class="icon"><use href="#icon-video"></use></svg>
+            Видео
+          </button>
+        </div>
+
+        <form class="greeting-form" data-form novalidate>
+          <div class="form-row">
+            <label class="field">
+              <span class="field__label">От кого</span>
+              <input
+                type="text"
+                name="author"
+                maxlength="48"
+                placeholder="Ваше имя"
+                autocomplete="name"
+                required
+              />
+            </label>
+            <label class="field">
+              <span class="field__label">
+                Кем приходитесь
+                <small>необязательно</small>
+              </span>
+              <input
+                type="text"
+                name="relation"
+                maxlength="48"
+                placeholder="Дочь, друг, коллега…"
+              />
+            </label>
+          </div>
+
+          <div class="form-panel" data-panel="text">
+            <label class="field">
+              <span class="field__label">
+                Поздравление
+                <small class="char-counter"><span data-count>0</span>/900</small>
+              </span>
+              <textarea
+                name="text"
+                maxlength="900"
+                rows="5"
+                placeholder="Оля, спасибо за…"
+              ></textarea>
+            </label>
+          </div>
+
+          <div class="form-panel" data-panel="video" hidden>
+            <div class="dropzone" data-dropzone>
+              <input
+                type="file"
+                name="video"
+                accept="video/mp4,video/webm,video/ogg,video/quicktime,.mp4,.webm,.ogg,.mov,.m4v"
+                hidden
+              />
+              <span class="dropzone__icon">
+                <svg class="icon"><use href="#icon-upload"></use></svg>
+              </span>
+              <strong>Перетащите видео сюда</strong>
+              <span>или <u>выберите файл</u> на устройстве</span>
+              <small>MP4, WebM, OGG или MOV · до 150 МБ</small>
+            </div>
+
+            <div class="file-preview" data-file-preview hidden>
+              <div class="file-preview__media">
+                <video data-file-video muted playsinline preload="metadata"></video>
+                <span class="file-preview__play">
+                  <svg class="icon"><use href="#icon-play"></use></svg>
+                </span>
+              </div>
+              <div class="file-preview__info">
+                <strong data-file-name></strong>
+                <span data-file-size></span>
+                <button type="button" data-remove-file>
+                  <svg class="icon"><use href="#icon-trash"></use></svg>
+                  Убрать
+                </button>
+              </div>
+            </div>
+            <p class="field-note">
+              Совет: для лучшей совместимости используйте MP4. Видео увидят все,
+              кто откроет эту страницу.
+            </p>
+          </div>
+
+          <p class="form-error" data-form-error role="alert" hidden></p>
+
+          <button class="button button--submit" type="submit" data-submit>
+            <span data-submit-label>Отправить поздравление</span>
+            <svg class="icon"><use href="#icon-heart"></use></svg>
+            <span class="spinner" data-spinner hidden></span>
+          </button>
+          <p class="privacy">
+            Поздравление будет видно всем гостям этой страницы.
+          </p>
+        </form>
+      </div>
+    </div>
+
+    <div class="modal modal--admin" data-admin-modal aria-hidden="true">
+      <div class="modal__backdrop" data-close-admin></div>
+      <div
+        class="modal__dialog admin-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Управление поздравлениями"
+      >
+        <button
+          class="modal__close"
+          type="button"
+          data-close-admin
+          aria-label="Закрыть"
+        >
+          <svg class="icon"><use href="#icon-close"></use></svg>
+        </button>
+
+        <div data-admin-login>
+          <div class="modal__intro">
+            <p class="section-kicker">
+              <span></span>
+              только для своих
+            </p>
+            <h2>Вход <em>администратора</em></h2>
+            <p>Введите пароль, чтобы управлять поздравлениями.</p>
+          </div>
+
+          <form class="admin-login-form" data-admin-login-form novalidate>
+            <label class="field">
+              <span class="field__label">Пароль</span>
+              <input
+                type="password"
+                name="password"
+                placeholder="Введите пароль"
+                autocomplete="current-password"
+                required
+              />
+            </label>
+            <p class="form-error" data-admin-error role="alert" hidden></p>
+            <button class="button button--submit" type="submit" data-admin-login-submit>
+              <span data-admin-login-label>Войти</span>
+              <svg class="icon"><use href="#icon-lock"></use></svg>
+              <span class="spinner" data-admin-spinner hidden></span>
+            </button>
+          </form>
+        </div>
+
+        <div data-admin-panel hidden>
+          <div class="modal__intro">
+            <p class="section-kicker">
+              <span></span>
+              панель управления
+            </p>
+            <h2>Поздравления <em>на сайте</em></h2>
+            <p>Удаляйте случайные или лишние сообщения. Видеофайл тоже удалится с сервера.</p>
+          </div>
+
+          <div class="admin-toolbar">
+            <span data-admin-count>0 поздравлений</span>
+            <button class="admin-logout" type="button" data-admin-logout>
+              <svg class="icon"><use href="#icon-logout"></use></svg>
+              Выйти
+            </button>
+          </div>
+
+          <div class="admin-list" data-admin-list></div>
+
+          <div class="admin-empty" data-admin-empty hidden>
+            <svg class="icon"><use href="#icon-heart"></use></svg>
+            <p>В карусели пока нет поздравлений.</p>
+          </div>
+
+          <p class="admin-hint">После удаления карусель обновится автоматически.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast" data-toast role="status" aria-live="polite">
+      <span class="toast__icon">
+        <svg class="icon"><use href="#icon-heart"></use></svg>
+      </span>
+      <div>
+        <strong>Спасибо!</strong>
+        <span data-toast-text>Поздравление уже в карусели.</span>
+      </div>
+    </div>
+
+    <div class="celebration" data-celebration aria-hidden="true"></div>
+  </body>
+</html>

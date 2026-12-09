@@ -1,0 +1,11 @@
+services:
+  birthday:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-mama2026}
+      PORT: 3000
+    volumes:
+      - ./data:/app/data
